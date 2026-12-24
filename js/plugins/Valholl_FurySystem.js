@@ -16,6 +16,15 @@ class FurySystem {
     character.fury = 0;
     return true;
   }
+
+  applyGloryOrDeath(character) {
+    if (!this.isAtThreshold(character)) return null;
+    character.gloryOrDeath = true;
+    return {
+      damageMultiplier: 3,
+      damageTakenMultiplier: 1.5,
+    };
+  }
 }
 
 module.exports = FurySystem;

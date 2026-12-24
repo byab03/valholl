@@ -35,6 +35,50 @@ class CombatSystem {
   getTurnCount() {
     return this.turnCount;
   }
+
+  // --- Stagger ---
+  addStaggerDamage(enemy, amount) {
+    enemy.stagger = (enemy.stagger || 0) + amount;
+  }
+
+  isStaggered(enemy) {
+    return (enemy.stagger || 0) >= (enemy.staggerThreshold || 30);
+  }
+
+  getStaggerDamageMultiplier(enemy) {
+    return this.isStaggered(enemy) ? 1.5 : 1.0;
+  }
+
+  resetStagger(enemy) {
+    enemy.stagger = 0;
+  }
+
+  // --- Dynamic Resistances ---
+  applyElementalHit(actor, element) {
+    actor.resistances = actor.resistances || {};
+    actor.resistances[element] = (actor.resistances[element] || 0) + 0.1;
+  }
+
+  // --- Combined Attacks ---
+  getCombinedAttackBonus(a, b) {
+    const bondA = (a.bondWith && a.bondWith[b.name]) || 0;
+    const bondB = (b.bondWith && b.bondWith[a.name]) || 0;
+    if (bondA > 60 && bondB > 60) return 1.5;
+    return 1.0;
+  }
+
+  // --- Charged Attacks ---
+  chargeAttack(actor) {
+    actor.charged = true;
+  }
+
+  getChargeDamageMultiplier(actor) {
+    return actor.charged ? 2 : 1;
+  }
+
+  consumeCharge(actor) {
+    actor.charged = false;
+  }
 }
 
 module.exports = CombatSystem;

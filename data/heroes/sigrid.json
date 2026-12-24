@@ -1,0 +1,41 @@
+{
+  "id": "sigrid",
+  "name": "Sigrid",
+  "class": "Valquiria",
+  "weapon": "Lanza",
+  "ultimate": "Grito de Freya",
+  "level": 1,
+  "stats": {
+    "hp": 100,
+    "mp": 50,
+    "atk": 12,
+    "def": 10,
+    "agi": 14
+  },
+  "skills": [
+    {
+      "id": "skill_010",
+      "name": "Estocada Veloz",
+      "type": "ataque",
+      "cost": 6,
+      "damage": 11
+    },
+    {
+      "id": "skill_011",
+      "name": "Escudo de Escudo",
+      "type": "defensa",
+      "cost": 8,
+      "effect": "defensa +25 por 2 turnos"
+    },
+    {
+      "id": "skill_012",
+      "name": "Grito de Freya",
+      "type": "ultimate",
+      "cost": 100,
+      "effect": "revive a un aliado con 50% HP"
+    }
+  ],
+  "bond": {
+    "fenrir": 0
+  }
+}

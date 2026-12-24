@@ -1,0 +1,41 @@
+{
+  "id": "eirik",
+  "name": "Eirik",
+  "class": "Berserker",
+  "weapon": "Hacha",
+  "ultimate": "Ragnarök Mode",
+  "level": 1,
+  "stats": {
+    "hp": 120,
+    "mp": 30,
+    "atk": 14,
+    "def": 8,
+    "agi": 10
+  },
+  "skills": [
+    {
+      "id": "skill_001",
+      "name": "Golpe Berserker",
+      "type": "ataque",
+      "cost": 5,
+      "damage": 12
+    },
+    {
+      "id": "skill_002",
+      "name": "Furia de Guerra",
+      "type": "buff",
+      "cost": 10,
+      "effect": "ataque +20 por 3 turnos"
+    },
+    {
+      "id": "skill_003",
+      "name": "Ragnarök Mode",
+      "type": "ultimate",
+      "cost": 100,
+      "effect": "inmortalidad 3 turnos"
+    }
+  ],
+  "bond": {
+    "fenrir": 0
+  }
+}

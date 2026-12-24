@@ -1,0 +1,41 @@
+{
+  "id": "fenja",
+  "name": "Fenja",
+  "class": "Loba de Fenrir",
+  "weapon": "Garras",
+  "ultimate": "Liberación de Gleipnir",
+  "level": 1,
+  "stats": {
+    "hp": 90,
+    "mp": 40,
+    "atk": 13,
+    "def": 7,
+    "agi": 16
+  },
+  "skills": [
+    {
+      "id": "skill_020",
+      "name": "Arañazo Bestial",
+      "type": "ataque",
+      "cost": 5,
+      "damage": 10
+    },
+    {
+      "id": "skill_021",
+      "name": "Aullido de Alerta",
+      "type": "soporte",
+      "cost": 8,
+      "effect": "agi +15 para todo el grupo por 2 turnos"
+    },
+    {
+      "id": "skill_022",
+      "name": "Liberación de Gleipnir",
+      "type": "ultimate",
+      "cost": 100,
+      "effect": "control de masas a todos los enemigos"
+    }
+  ],
+  "bond": {
+    "fenrir": 0
+  }
+}

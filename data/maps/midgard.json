@@ -1,0 +1,36 @@
+{
+  "id": "midgard",
+  "name": "Midgard",
+  "startZone": "midgard_01",
+  "zones": [
+    {
+      "id": "midgard_01",
+      "name": "Bosque de los Caídos",
+      "encounterRate": 15,
+      "description": "Un bosque sombrío donde los draugr merodean entre los árboles."
+    },
+    {
+      "id": "midgard_02",
+      "name": "Ruinas de la Fortaleza",
+      "encounterRate": 25,
+      "description": "Ruinas de una antigua fortaleza vikinga, ahora hogar del Draugr Rey."
+    },
+    {
+      "id": "midgard_03",
+      "name": "Cima del Álamo",
+      "encounterRate": 10,
+      "description": "Un mirador con vista a todo Midgard. Zona segura para descansar."
+    }
+  ],
+  "transitions": [
+    { "from": "midgard_01", "to": "midgard_02", "condition": null },
+    { "from": "midgard_02", "to": "midgard_01", "condition": null },
+    { "from": "midgard_01", "to": "midgard_03", "condition": null },
+    { "from": "midgard_03", "to": "midgard_01", "condition": null }
+  ],
+  "encounters": {
+    "midgard_01": ["draugr_guerrero", "esqueleto_arquero"],
+    "midgard_02": ["draugr_rey", "espíritu_guardian"],
+    "midgard_03": []
+  }
+}

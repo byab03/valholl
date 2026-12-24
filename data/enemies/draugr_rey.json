@@ -1,0 +1,59 @@
+{
+  "id": "draugr_rey",
+  "name": "Draugr Rey",
+  "level": 12,
+  "stats": {
+    "hp": 450,
+    "mp": 80,
+    "atk": 18,
+    "def": 14,
+    "agi": 8
+  },
+  "abilities": [
+    {
+      "id": "ability_101",
+      "name": "Golpe de Tumba",
+      "type": "ataque",
+      "damage": 25,
+      "effect": "aturde al objetivo por 1 turno"
+    },
+    {
+      "id": "ability_102",
+      "name": "Ola de Cadáveres",
+      "type": "area",
+      "damage": 15,
+      "effect": "daño a todo el grupo"
+    },
+    {
+      "id": "ability_103",
+      "name": "Furia del Tumba",
+      "type": "ultimate",
+      "cost": 100,
+      "damage": 40,
+      "effect": "daño masivo + gloria o muerte"
+    }
+  ],
+  "furyBehavior": {
+    "threshold": 100,
+    "ultimate": "ability_103",
+    "gainOnDamageTaken": 0.15,
+    "gainOnAttack": 0.10,
+    "x2Below50PercentHp": true,
+    "gloriaOMuerte": {
+      "damageMultiplier": 3,
+      "damageTakenMultiplier": 1.5,
+      "duration": 1
+    }
+  },
+  "resistances": {
+    "fuego": 0,
+    "hielo": 0,
+    "rayo": 0,
+    "agua": 0
+  },
+  "loot": {
+    "oro": 200,
+    "skat": 50,
+    "items": ["runas_escudo_1"]
+  }
+}

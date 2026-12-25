@@ -1,0 +1,118 @@
+{
+  "id": "dlc1_dark_gods_characters",
+  "nombre": "Personajes DLC 1: Dark Gods",
+  "jugables": [
+    {
+      "id": "bjorn",
+      "nombre": "Björn",
+      "tipo": "jugable",
+      "rol": "Heredero",
+      "arma": "Espada + Escudo",
+      "definitiva": "Legado de Sangre",
+      "stats": {
+        "hp": 140,
+        "mp": 60,
+        "atk": 16,
+        "def": 14,
+        "agi": 8
+      },
+      "descripcion": "Heredero de una estirpe caída, busca redimir el nombre de su familia."
+    },
+    {
+      "id": "astor",
+      "nombre": "Astor",
+      "tipo": "jugable",
+      "rol": "Explorador",
+      "arma": "Arco + Dagas",
+      "definitiva": "Flecha del Caos",
+      "stats": {
+        "hp": 110,
+        "mp": 70,
+        "atk": 14,
+        "def": 10,
+        "agi": 16
+      },
+      "descripcion": "Explorador experto en rastreo y sigilo, conoce cada rincón de los Nueve Reinos."
+    },
+    {
+      "id": "hel",
+      "nombre": "Hel",
+      "tipo": "jugable",
+      "rol": "Nigromante",
+      "arma": "Guadaña",
+      "definitiva": "Toque de la Muerte",
+      "stats": {
+        "hp": 100,
+        "mp": 100,
+        "atk": 12,
+        "def": 12,
+        "agi": 10
+      },
+      "descripcion": "Diosa del inframundo, domina la muerte y los espíritus."
+    },
+    {
+      "id": "vidar",
+      "nombre": "Vidar",
+      "tipo": "jugable",
+      "rol": "Dios del Silencio",
+      "arma": "Espada de sombras",
+      "definitiva": "Silencio Eterno",
+      "stats": {
+        "hp": 130,
+        "mp": 50,
+        "atk": 18,
+        "def": 12,
+        "agi": 10
+      },
+      "descripcion": "Dios del silencio y la venganza, silencioso y letal en combate."
+    },
+    {
+      "id": "nyx",
+      "nombre": "Nyx",
+      "tipo": "jugable",
+      "rol": "Diosa de la Noche",
+      "arma": "Cuchillas lunares",
+      "definitiva": "Manto de Sombras",
+      "stats": {
+        "hp": 90,
+        "mp": 110,
+        "atk": 15,
+        "def": 8,
+        "agi": 18
+      },
+      "descripcion": "Diosa de la noche, se mueve entre las sombras con gracia letal."
+    },
+    {
+      "id": "modi",
+      "nombre": "Móði",
+      "tipo": "jugable",
+      "rol": "Dios de la Ira",
+      "arma": "Mazo eléctrico",
+      "definitiva": "Furia de Thor",
+      "stats": {
+        "hp": 150,
+        "mp": 40,
+        "atk": 20,
+        "def": 10,
+        "agi": 6
+      },
+      "descripcion": "Dios de la ira y la furia, ataca con fuerza bruta y rayo."
+    },
+    {
+      "id": "sigyn",
+      "nombre": "Sigyn",
+      "tipo": "jugable",
+      "rol": "Diosa de la Lealtad",
+      "arma": "Escudo + daga",
+      "definitiva": "Juramento Eterno",
+      "stats": {
+        "hp": 120,
+        "mp": 80,
+        "atk": 10,
+        "def": 16,
+        "agi": 8
+      },
+      "descripcion": "Diosa de la lealtad, protege a sus aliados con escudo y juramento."
+    }
+  ]
+}

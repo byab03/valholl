@@ -1,10 +1,23 @@
 class RuneSystem {
   constructor() {
     this.maxSlots = 4;
+    this.runes = {};
   }
 
   getMaxSlots() {
     return this.maxSlots;
+  }
+
+  loadRunes(dlcId) {
+    const fs = require("fs");
+    const path = require("path");
+    const filePath = path.join(__dirname, `../../data/pbs/${dlcId}_runes.json`);
+    const data = JSON.parse(fs.readFileSync(filePath, "utf8"));
+    this.runes = {};
+    for (const r of data.runas) {
+      this.runes[r.id] = r;
+    }
+    return data.runas;
   }
 
   getEquippedCount(actor) {
@@ -63,6 +76,10 @@ class RuneSystem {
       }
     }
     return { damageMultiplier: 1.0 };
+  }
+
+  getRune(id) {
+    return this.runes[id] || null;
   }
 }
 

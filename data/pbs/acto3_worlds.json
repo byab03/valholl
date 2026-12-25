@@ -1,0 +1,26 @@
+{
+  "id": "acto3_dark_gods_final",
+  "nombre": "Acto III: El Ocaso de los Dioses",
+  "descripcion": "Helheim y Yggdrasil, el reino de los muertos y el árbol del mundo, donde se decide el destino de los nueve reinos.",
+  "nivelRecomendado": 50,
+  "mundos": [
+    {
+      "id": "helheim",
+      "nombre": "Helheim",
+      "descripcion": "El reino de los muertos, gobernado por Hela, donde descansan los que no murieron en batalla.",
+      "nivelRecomendado": 50,
+      "tipo": "inframundo",
+      "clima": "Niebla",
+      "enemigos": ["draugr", "espíritu_vengativo", "guardia_de_hel"]
+    },
+    {
+      "id": "yggdrasil",
+      "nombre": "Yggdrasil",
+      "descripcion": "El árbol del mundo que conecta los nueve reinos, escenario del enfrentamiento final contra Odín.",
+      "nivelRecomendado": 55,
+      "tipo": "árbol_mundial",
+      "clima": "Aurora",
+      "enemigos": ["einherji_corrupto", "valquiria_caída", "odín"]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "acto2_3_enemies",
+  "nombre": "Enemigos y jefes Acto II y III",
+  "jefes": [
+    {
+      "id": "surtur",
+      "nombre": "Surtur",
+      "tipo": "jefe_acto2",
+      "mundo": "muspelheim",
+      "nivel": 30,
+      "stats": {
+        "hp": 600,
+        "mp": 200,
+        "atk": 28,
+        "def": 20,
+        "agi": 12
+      },
+      "habilidades": ["Llama de Muspelheim", "Espada Llameante", "Inferno Eterno"],
+      "descripcion": "Rey de los gigantes de fuego, portador de la espada llameante que destruirá el mundo en el Ragnarök."
+    },
+    {
+      "id": "dragon_escarcha",
+      "nombre": "Dragón de Escarcha",
+      "tipo": "jefe_acto2",
+      "mundo": "niflheim",
+      "nivel": 40,
+      "stats": {
+        "hp": 750,
+        "mp": 250,
+        "atk": 32,
+        "def": 24,
+        "agi": 14
+      },
+      "habilidades": ["Aliento de Escarcha", "Ala de Hielo", "Escarcha Eterna"],
+      "descripcion": "Dragón ancestral que habita en las profundidades de Niflheim, custodio de tesoros olvidados."
+    },
+    {
+      "id": "hela",
+      "nombre": "Hela",
+      "tipo": "jefe_acto3",
+      "mundo": "helheim",
+      "nivel": 55,
+      "stats": {
+        "hp": 900,
+        "mp": 400,
+        "atk": 35,
+        "def": 28,
+        "agi": 16
+      },
+      "habilidades": ["Toque de la Muerte", "Ejército de Draugr", "Manto de Sombras"],
+      "descripcion": "Diosa del inframundo, hija de Loki, gobernante de Helheim y dueña de los muertos que no caen en batalla."
+    },
+    {
+      "id": "odin",
+      "nombre": "Odín",
+      "tipo": "jefe_final",
+      "mundo": "yggdrasil",
+      "nivel": 60,
+      "stats": {
+        "hp": 1500,
+        "mp": 600,
+        "atk": 45,
+        "def": 35,
+        "agi": 25
+      },
+      "habilidades": ["Gungnir", "Sabiduría de Mímir", "Ojo de Odín"],
+      "definitiva": "Ragnarök",
+      "fases": 3,
+      "descripcion": "El Padre de Todo, gobernante de Asgard y creador del mundo congelado. Último obstáculo para liberar el destino."
+    }
+  ]
+}

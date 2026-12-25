@@ -1,0 +1,52 @@
+{
+  "id": "acto2_3_characters",
+  "nombre": "Personajes Acto II y III",
+  "jugables": [
+    {
+      "id": "brandr",
+      "nombre": "Brandr",
+      "tipo": "jugable",
+      "rol": "Herrero Rúnico",
+      "arma": "Martillo",
+      "definitiva": "Forja de Ivaldi",
+      "stats": {
+        "hp": 150,
+        "mp": 70,
+        "atk": 18,
+        "def": 16,
+        "agi": 7
+      },
+      "descripcion": "Herrero experto en runas, forja armas que canalizan el poder de los dioses."
+    },
+    {
+      "id": "hvitserk",
+      "nombre": "Hvitserk",
+      "rol": "Chamán",
+      "arma": "Báculo",
+      "definitiva": "Profecía de las Nornas",
+      "stats": {
+        "hp": 110,
+        "mp": 130,
+        "atk": 12,
+        "def": 10,
+        "agi": 12
+      },
+      "descripcion": "Chamán visionario que se comunica con las Nornas y ve hilos del destino."
+    },
+    {
+      "id": "einar",
+      "nombre": "Einar",
+      "rol": "Domador de Bestias",
+      "arma": "Arco + Lazo",
+      "definitiva": "Ejército de Yggdrasil",
+      "stats": {
+        "hp": 130,
+        "mp": 90,
+        "atk": 15,
+        "def": 12,
+        "agi": 14
+      },
+      "descripcion": "Domador de bestias legendarias, conecta con la naturaleza y los guardianes de Yggdrasil."
+    }
+  ]
+}

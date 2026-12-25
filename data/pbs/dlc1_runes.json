@@ -1,0 +1,38 @@
+{
+  "id": "dlc1_dark_gods_runes",
+  "nombre": "Runas DLC 1: Dark Gods",
+  "runas": [
+    {
+      "id": "runa_fuego_dlc1",
+      "nombre": "Runa de Fuego Sombría",
+      "tipo": "ofensiva",
+      "elemento": "fuego",
+      "efecto": { "stat": "pAtk", "mod": 0.15 },
+      "rareza": 2
+    },
+    {
+      "id": "runa_escudo_dlc1",
+      "nombre": "Runa de Escudo Oscuro",
+      "tipo": "defensiva",
+      "elemento": null,
+      "efecto": { "stat": "pDef", "mod": 0.18 },
+      "rareza": 2
+    },
+    {
+      "id": "runa_viento_dlc1",
+      "nombre": "Runa de Viento Lunar",
+      "tipo": "soporte",
+      "elemento": null,
+      "efecto": { "stat": "agi", "mod": 0.12 },
+      "rareza": 3
+    },
+    {
+      "id": "runa_odin_dlc1",
+      "nombre": "Runa de Odín Oscuro",
+      "tipo": "unica",
+      "elemento": null,
+      "efecto": { "stat": "slots", "mod": 1 },
+      "rareza": 4
+    }
+  ]
+}

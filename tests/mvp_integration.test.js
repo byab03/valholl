@@ -1,4 +1,4 @@
-const FurySystem = require("../js/plugins/Valholl_FurySystem");
+const FurySystem = require("../js/plugins/Valholl_FurySystem.js");
 const CombatSystem = require("../js/plugins/Valholl_CombatSystem");
 const RuneSystem = require("../js/plugins/Valholl_RuneSystem");
 const BondSystem = require("../js/plugins/Valholl_BondSystem");
@@ -15,7 +15,6 @@ test("all MVP plugins load without errors", () => {
 });
 
 test("integrated hero can use fury, runes, bond, and economy together", () => {
-  const fury = new FurySystem();
   const combat = new CombatSystem();
   const runes = new RuneSystem();
   const bonds = new BondSystem();
@@ -27,15 +26,15 @@ test("integrated hero can use fury, runes, bond, and economy together", () => {
     name: "Eirik",
     hp: 120,
     maxHp: 120,
-    fury: 0,
+    _vhFuria: 0,
     stats: { pAtk: 10, agi: 8, pDef: 5 },
     equippedRunes: [],
     bond: { id: "FENRIR", nivel: 1, transformUses: 0, transformMaxUses: 1 }
   };
 
-  // Fury: take damage → fury increases
-  fury.addFury(eirik, "damage", 20);
-  expect(eirik.fury).toBe(15);
+  // Fury: add fury → increases
+  FurySystem.add(eirik, 15);
+  expect(eirik._vhFuria).toBe(15);
 
   // Combat: add to initiative
   combat.addCombatant(eirik);
@@ -61,18 +60,17 @@ test("integrated hero can use fury, runes, bond, and economy together", () => {
   expect(economy.getSkat()).toBe(50);
 
   // Fury at 100 → trigger ultimate
-  eirik.fury = 100;
-  expect(fury.isAtThreshold(eirik)).toBe(true);
-  expect(fury.triggerUltimate(eirik)).toBe(true);
-  expect(eirik.fury).toBe(0);
+  eirik._vhFuria = 100;
+  expect(FurySystem.isAtThreshold(eirik)).toBe(true);
+  expect(FurySystem.triggerUltimate(eirik)).toBe(true);
+  expect(eirik._vhFuria).toBe(0);
 });
 
 test("gloria o muerte only works at 100% fury", () => {
-  const fury = new FurySystem();
-  const eirik = { fury: 99 };
-  expect(fury.applyGloryOrDeath(eirik)).toBeNull();
-  eirik.fury = 100;
-  const result = fury.applyGloryOrDeath(eirik);
+  const eirik = { _vhFuria: 99 };
+  expect(FurySystem.applyGloryOrDeath(eirik)).toBeNull();
+  eirik._vhFuria = 100;
+  const result = FurySystem.applyGloryOrDeath(eirik);
   expect(result.damageMultiplier).toBe(3);
   expect(result.damageTakenMultiplier).toBe(1.5);
 });

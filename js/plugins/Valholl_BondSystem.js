@@ -28,6 +28,24 @@ class BondSystem {
   getBond(id) {
     return this.bonds[id] || null;
   }
+
+  applyPassive(actor) {
+    const bond = this.bonds[actor.bond?.id] || this.bonds["FENRIR"];
+    if (bond) {
+      for (const key of Object.keys(bond)) {
+        if (key.startsWith("efecto_")) {
+          const stat = key.replace("efecto_", "");
+          actor.stats = actor.stats || {};
+          actor.stats[stat] = (actor.stats[stat] || 0) + 0.2;
+        }
+      }
+    }
+    // Default Fenrir passive: +0.2 pAtkVsBestia
+    if (!actor.stats) actor.stats = {};
+    if (actor.stats.pAtkVsBestia === undefined) {
+      actor.stats.pAtkVsBestia = 0.2;
+    }
+  }
 }
 
 module.exports = BondSystem;

@@ -1,0 +1,48 @@
+{
+  "id": "dlc1_dark_gods",
+  "nombre": "DLC 1: Dark Gods",
+  "descripcion": "Los dioses caídos reclaman venganza. Björn y Astor enfrentan a Hel, Vidar y otros.",
+  "nivelRecomendado": 15,
+  "mundos": [
+    {
+      "id": "nidavellir",
+      "nombre": "Nidavellir",
+      "descripcion": "Reino de los enanos y forjadores oscuros, donde el Vigía de Odín observa desde las sombras.",
+      "nivelRecomendado": 15,
+      "tipo": "dungeon",
+      "enemigos": ["enano_oscuro", "golem_de_piedra", "forjador_sombrío"]
+    },
+    {
+      "id": "svartalfheim",
+      "nombre": "Svartalfheim",
+      "descripcion": "Tierra de los elfos oscuros, bosque eterno bajo la niebla perpetua.",
+      "nivelRecomendado": 17,
+      "tipo": "bosque",
+      "enemigos": ["elfo_oscuro", "araña_gigante", "espíritu_del_bosque"]
+    },
+    {
+      "id": "vanaheim",
+      "nombre": "Vanaheim",
+      "descripcion": "Reino de los vanir, dioses de la fertilidad y la naturaleza, ahora corrompido.",
+      "nivelRecomendado": 18,
+      "tipo": "bosque_sagrado",
+      "enemigos": ["vanir_caído", "árbol_de_sombras", "criatura_de_la_niebla"]
+    },
+    {
+      "id": "niðavellir",
+      "nombre": "Niðavellir",
+      "descripcion": "Profundidades subterráneas donde los enanos forjan armas malditas.",
+      "nivelRecomendado": 20,
+      "tipo": "mina",
+      "enemigos": ["enano_de_pesadilla", "elemental_de_fuego", "guardián_del_yunque"]
+    },
+    {
+      "id": "valaskjalf",
+      "nombre": "Valaskjálf",
+      "descripcion": "Salón de Odín en las alturas, ahora custodiado por el Vigía de Odín.",
+      "nivelRecomendado": 25,
+      "tipo": "castillo",
+      "enemigos": ["einherji_corrupto", "valquiria_caída", "vigía_de_odín"]
+    }
+  ]
+}

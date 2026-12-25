@@ -1,0 +1,96 @@
+{
+  "id": "dlc1_dark_gods_encounters",
+  "nombre": "Encuentros DLC 1: Dark Gods",
+  "encuentros": [
+    {
+      "mundoId": "nidavellir",
+      "enemigo": "enano_oscuro",
+      "nivel": 15,
+      "tasa": 35
+    },
+    {
+      "mundoId": "nidavellir",
+      "enemigo": "golem_de_piedra",
+      "nivel": 16,
+      "tasa": 30
+    },
+    {
+      "mundoId": "nidavellir",
+      "enemigo": "forjador_sombrío",
+      "nivel": 18,
+      "tasa": 10
+    },
+    {
+      "mundoId": "svartalfheim",
+      "enemigo": "elfo_oscuro",
+      "nivel": 17,
+      "tasa": 35
+    },
+    {
+      "mundoId": "svartalfheim",
+      "enemigo": "araña_gigante",
+      "nivel": 18,
+      "tasa": 30
+    },
+    {
+      "mundoId": "svartalfheim",
+      "enemigo": "espíritu_del_bosque",
+      "nivel": 19,
+      "tasa": 10
+    },
+    {
+      "mundoId": "vanaheim",
+      "enemigo": "vanir_caído",
+      "nivel": 18,
+      "tasa": 35
+    },
+    {
+      "mundoId": "vanaheim",
+      "enemigo": "árbol_de_sombras",
+      "nivel": 19,
+      "tasa": 30
+    },
+    {
+      "mundoId": "vanaheim",
+      "enemigo": "criatura_de_la_niebla",
+      "nivel": 20,
+      "tasa": 10
+    },
+    {
+      "mundoId": "niðavellir",
+      "enemigo": "enano_de_pesadilla",
+      "nivel": 20,
+      "tasa": 35
+    },
+    {
+      "mundoId": "niðavellir",
+      "enemigo": "elemental_de_fuego",
+      "nivel": 21,
+      "tasa": 30
+    },
+    {
+      "mundoId": "niðavellir",
+      "enemigo": "guardián_del_yunque",
+      "nivel": 22,
+      "tasa": 10
+    },
+    {
+      "mundoId": "valaskjalf",
+      "enemigo": "einherji_corrupto",
+      "nivel": 25,
+      "tasa": 35
+    },
+    {
+      "mundoId": "valaskjalf",
+      "enemigo": "valquiria_caída",
+      "nivel": 26,
+      "tasa": 30
+    },
+    {
+      "mundoId": "valaskjalf",
+      "enemigo": "vigía_de_odín",
+      "nivel": 30,
+      "tasa": 5
+    }
+  ]
+}

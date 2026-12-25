@@ -1,0 +1,26 @@
+{
+  "id": "acto2_dark_gods_continua",
+  "nombre": "Acto II: Los Reinos en Guerra",
+  "descripcion": "Muspelheim y Niflheim, reinos de fuego y hielo en conflicto eterno.",
+  "nivelRecomendado": 30,
+  "mundos": [
+    {
+      "id": "muspelheim",
+      "nombre": "Muspelheim",
+      "descripcion": "Reino del fuego eterno, hogar de Surtur y los gigantes de fuego.",
+      "nivelRecomendado": 30,
+      "tipo": "infierno",
+      "clima": "Fuego del Crepúsculo",
+      "enemigos": ["gigante_de_fuego", "demonio_de_lava", "espíritu_del_calor"]
+    },
+    {
+      "id": "niflheim",
+      "nombre": "Niflheim",
+      "descripcion": "Reino del hielo y la niebla, tierras gélidas donde reposan los muertos no dignos de Valhalla.",
+      "nivelRecomendado": 35,
+      "tipo": "tundra",
+      "clima": "Nieve Eterna",
+      "enemigos": ["gigante_de_hielo", "espectro_de_hielo", "lobo_de_hielo"]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "dlc1_dark_gods_enemies",
+  "nombre": "Enemigos y jefes DLC 1: Dark Gods",
+  "jefes_ocultos": [
+    {
+      "id": "forjador_de_sombras",
+      "nombre": "El Forjador de Sombras",
+      "tipo": "jefe_oculto",
+      "mundo": "nidavellir",
+      "requisito": "Forjar 3 armas en la forja oculta",
+      "mecanica_unica": "Crea armas que atacan por sí solas",
+      "recompensa": "Yunque de Sombras (permite mejorar armas a +5)",
+      "stats": {
+        "hp": 400,
+        "mp": 100,
+        "atk": 22,
+        "def": 16,
+        "agi": 10
+      },
+      "nivel": 16
+    },
+    {
+      "id": "rey_de_elfos_olvidado",
+      "nombre": "El Rey de los Elfos Olvidado",
+      "tipo": "jefe_oculto",
+      "mundo": "svartalfheim",
+      "requisito": "Encontrar su trono en una cueva oculta",
+      "mecanica_unica": "Invoca elfos oscuros cada 2 turnos",
+      "recompensa": "Corona de Elfos (aumenta daño a elfos)",
+      "stats": {
+        "hp": 380,
+        "mp": 140,
+        "atk": 20,
+        "def": 14,
+        "agi": 14
+      },
+      "nivel": 17
+    },
+    {
+      "id": "diosa_de_la_niebla",
+      "nombre": "La Diosa de la Niebla",
+      "tipo": "jefe_oculto",
+      "mundo": "vanaheim",
+      "requisito": "Completar el ritual de la diosa (3 objetos)",
+      "mecanica_unica": "Solo vulnerable en la niebla",
+      "recompensa": "Amuleto de Niebla (inmunidad a oscuridad)",
+      "stats": {
+        "hp": 350,
+        "mp": 160,
+        "atk": 18,
+        "def": 12,
+        "agi": 16
+      },
+      "nivel": 18
+    },
+    {
+      "id": "herrero_de_pesadillas",
+      "nombre": "El Herrero de Pesadillas",
+      "tipo": "jefe_oculto",
+      "mundo": "niðavellir",
+      "requisito": "Encontrar su yunque en una mina abandonada",
+      "mecanica_unica": "Crea pesadillas que dañan a todo el equipo",
+      "recompensa": "Martillo de Pesadillas (arma con daño caótico)",
+      "stats": {
+        "hp": 420,
+        "mp": 80,
+        "atk": 24,
+        "def": 18,
+        "agi": 8
+      },
+      "nivel": 20
+    },
+    {
+      "id": "vigia_de_hel",
+      "nombre": "El Vigía de Hel",
+      "tipo": "jefe_oculto",
+      "mundo": "helheim",
+      "requisito": "No matar a ningún enemigo en Helheim (decisión)",
+      "mecanica_unica": "Juzga al equipo por sus pecados pasados",
+      "recompensa": "Lágrima de Hel (revive a 1 aliado por batalla)",
+      "stats": {
+        "hp": 450,
+        "mp": 120,
+        "atk": 22,
+        "def": 14,
+        "agi": 12
+      },
+      "nivel": 22
+    }
+  ],
+  "jefe_final": {
+    "id": "vigia_de_odin",
+    "nombre": "El Vigía de Odín",
+    "tipo": "jefe_final",
+    "mundo": "valaskjalf",
+    "requisito": "Completar los 5 mundos del DLC 1",
+    "mecanica_unica": "Tres fases: defiende, acusa con tus decisiones, agotado",
+    "recompensa": "Corona del Vigía (acceso al postgame)",
+    "stats": {
+      "hp": 800,
+      "mp": 300,
+      "atk": 30,
+      "def": 25,
+      "agi": 18
+    },
+    "nivel": 30,
+    "fases": 3
+  }
+}

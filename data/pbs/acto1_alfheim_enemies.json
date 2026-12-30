@@ -1,0 +1,84 @@
+{
+  "id": "acto1_alfheim_enemies",
+  "nombre": "Enemigos y Jefes Acto I - Alfheim",
+  "enemigos_comunes": [
+    {
+      "id": "elfo_luz_guardian",
+      "nombre": "Elfo de la Luz Guardián",
+      "nivel": 18,
+      "stats": { "hp": 180, "mp": 80, "atk": 16, "def": 14, "agi": 12 },
+      "debilidad": "oscuridad/corrupcion",
+      "zona": "praetorium_dryadalis",
+      "tipo": "común",
+      "habilidades": ["Rayo de Luz", "Escudo Rúnico", "Destello Cegador"]
+    },
+    {
+      "id": "runa_viva_luz",
+      "nombre": "Runa Viva de Luz",
+      "nivel": 17,
+      "stats": { "hp": 120, "mp": 100, "atk": 14, "def": 10, "agi": 10 },
+      "debilidad": "físico/dispel",
+      "zona": "praetorium_dryadalis",
+      "tipo": "común",
+      "habilidades": ["Pulso Rúnico", "Sello de Luz", "Duplicar Runa"]
+    },
+    {
+      "id": "espectro_dryadalis",
+      "nombre": "Espectro de Dryadalis",
+      "nivel": 19,
+      "stats": { "hp": 160, "mp": 120, "atk": 15, "def": 12, "agi": 11 },
+      "debilidad": "luz/sagrado",
+      "zona": "praetorium_dryadalis",
+      "tipo": "élite",
+      "habilidades": ["Garra Espectral", "Drenaje de Luz", "Fase Etérea"]
+    },
+    {
+      "id": "guardian_vidblainn",
+      "nombre": "Guardián de Víðbláinn",
+      "nivel": 20,
+      "stats": { "hp": 250, "mp": 100, "atk": 18, "def": 16, "agi": 10 },
+      "debilidad": "oscuridad/veneno",
+      "zona": "vidblainn",
+      "tipo": "mini-jefe",
+      "habilidades": ["Golpe de Raíz", "Escudo de Yggdrasil", "Llamado de la Naturaleza"]
+    },
+    {
+      "id": "espiritu_yggdrasil",
+      "nombre": "Espíritu de Yggdrasil",
+      "nivel": 20,
+      "stats": { "hp": 200, "mp": 150, "atk": 16, "def": 14, "agi": 12 },
+      "debilidad": "fuego/corrupción",
+      "zona": "vidblainn",
+      "tipo": "común",
+      "habilidades": ["Látigo de Raíz", "Bendición del Árbol", "Purificación"]
+    }
+  ],
+  "jefe_final": {
+    "id": "reina_ljosalfar",
+    "nombre": "Reina Ljósálfar",
+    "tipo": "jefe_final_acto1_mundo2",
+    "mundo": "alfheim",
+    "zona": "reina_ljosalfar_arena",
+    "nivel": 20,
+    "stats": {
+      "hp": 600,
+      "mp": 300,
+      "atk": 22,
+      "def": 18,
+      "agi": 20
+    },
+    "habilidades": [
+      "Juicio de la Luz",
+      "Puzlo Rúnico en Combate",
+      "Lluvia de Estrellas Ofensiva",
+      "Invocación: Elfos de la Luz",
+      "Cambio de Fase: Luz Pura ↔ Corrupción Oscura"
+    ],
+    "mecanica_unica": "Puzles de luz y runas INTEGRADOS EN COMBATE: debe resolver patrones de luz para exponer puntos débiles. Invoca Elfos de la Luz que curan/buffean a la jefa.",
+    "recompensa": "Corona Ljósálfar (acceso zona postgame Alfheim), 1000 Oro, 100 Skat, Runas de Luz",
+    "fases": 3,
+    "fase_1": { "hp_inicio": 100, "hp_fin": 66, "mecanica": "Juicio de la Luz + Puzles runas básicos" },
+    "fase_2": { "hp_inicio": 66, "hp_fin": 33, "mecanica": "Invocación Elfos Luz + Puzles runas complejos (espejos/prismas)" },
+    "fase_3": { "hp_inicio": 33, "hp_fin": 0, "mecanica": "Cambio Luz↔Oscuridad + Lluvia de Estrellas Ofensiva + Invocación masiva" }
+  }
+}

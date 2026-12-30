@@ -1,0 +1,56 @@
+{
+  "id": "acto1_alfheim_encounters",
+  "nombre": "Encuentros Acto I - Alfheim",
+  "encuentros": [
+    {
+      "zona": "alfheim_ciudad",
+      "enemigo": "none",
+      "nivel": 0,
+      "tasa": 0,
+      "nota": "Safe zone - sin encuentros"
+    },
+    {
+      "zona": "praetorium_dryadalis",
+      "enemigo": "elfo_luz_guardian",
+      "nivel": 18,
+      "tasa": 35
+    },
+    {
+      "zona": "praetorium_dryadalis",
+      "enemigo": "runa_viva_luz",
+      "nivel": 17,
+      "tasa": 30
+    },
+    {
+      "zona": "praetorium_dryadalis",
+      "enemigo": "espectro_dryadalis",
+      "nivel": 19,
+      "tasa": 20
+    },
+    {
+      "zona": "praetorium_dryadalis",
+      "enemigo": "elfo_luz_guardian",
+      "nivel": 18,
+      "tasa": 15
+    },
+    {
+      "zona": "vidblainn",
+      "enemigo": "guardian_vidblainn",
+      "nivel": 20,
+      "tasa": 10
+    },
+    {
+      "zona": "vidblainn",
+      "enemigo": "espiritu_yggdrasil",
+      "nivel": 20,
+      "tasa": 15
+    },
+    {
+      "zona": "reina_ljosalfar_arena",
+      "enemigo": "reina_ljosalfar",
+      "nivel": 20,
+      "tasa": 100,
+      "nota": "Boss final - encuentro garantizado"
+    }
+  ]
+}

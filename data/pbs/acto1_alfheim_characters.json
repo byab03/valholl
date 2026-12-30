@@ -1,0 +1,60 @@
+{
+  "id": "acto1_alfheim_characters",
+  "nombre": "Personajes Acto I - Alfheim",
+  "npcs_aliados": [
+    {
+      "id": "freyr",
+      "nombre": "Freyr",
+      "rol": "Dios Vanir / Aliado",
+      "descripcion": "Dios de la fertilidad, la prosperidad y la paz. Hermano de Freyja. Gobierna Alfheim junto a la Reina Ljósálfar. Ofrece guía y bendiciones al grupo.",
+      "ubicacion": "alfheim_ciudad",
+      "funcion": [
+        "Explica historia de Alfheim y la Lluvia de Estrellas",
+        "Revela conexión entre Partículas de Estrella y Yggdrasil",
+        "Otorga bendición: +20% resistencia a luz/oscuridad",
+        "Advierte sobre la corrupción de los Elfos Oscuros"
+      ],
+      "dialogos_clave": [
+        "La Lluvia de Estrellas no es solo belleza... es la sangre de Yggdrasil cayendo.",
+        "Los Elfos Oscuros no son enemigos por naturaleza. Fueron corrompidos. Igual que Jörmundgander.",
+        "Toma esta bendición. La necesitarás donde la luz no llega."
+      ],
+      "bendicion_otorgada": "Bendición de Freyr: +20% RES Luz/Oscuridad, regeneración MP +5/turno"
+    },
+    {
+      "id": "andlang",
+      "nombre": "Andlang",
+      "rol": "Guía / Mensajero de los Cielos",
+      "descripcion": "Elfo ancestral que habita en los cielos de Alfheim. Conoce los secretos de la Lluvia de Estrellas y el Praetorium Dryadalis. Guía al grupo hacia el santuario.",
+      "ubicacion": "alfheim_ciudad → praetorium_dryadalis",
+      "funcion": [
+        "Guía al grupo al Praetorium Dryadalis",
+        "Explica mecánica de puzles de luz y runas",
+        "Revela ubicación de Víðbláinn",
+        "Entrega Manual: Runas de Luz"
+      ],
+      "dialogos_clave": [
+        "La luz no solo ilumina... revela. Las runas de luz muestran lo que las sombras ocultan.",
+        "El Praetorium no es una tumba. Es un examen. Solo los dignos pasan.",
+        "Víðbláinn espera. Las raíces de Yggdrasil beben la Lluvia de Estrellas."
+      ],
+      "item_entregado": "runas_luz"
+    }
+  ],
+  "razas": [
+    {
+      "id": "elfos_luz",
+      "nombre": "Elfos de la Luz (Ljósálfar)",
+      "descripcion": "Habitantes originales de Alfheim. Seres de luz pura, longevos, maestros de la magia rúnica y la manipulación de luz estelar. Pacíficos pero feroces defensores de su hogar.",
+      "habilidades_raciales": ["Visión Nocturna Perfecta", "Manipulación de Luz", "Resistencia Mágica Innata"],
+      "debilidad": "Vulnerables a corrupción oscura"
+    },
+    {
+      "id": "elfos_oscuro",
+      "nombre": "Elfos Oscuros (Dökkálfar)",
+      "descripcion": "Elfos de la Luz corrompidos por la influencia de los Elfos Oscuros de Svartalfheim y la podredumbre de Odín. Sirven a la Reina Ljósálfar... o a quien la controle.",
+      "habilidades_raciales": ["Sigilo Mágico", "Corrupción de Luz", "Debilitamiento Rúnico"],
+      "debilidad": "Sensibles a luz pura / Partículas de Estrella"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "acto1_key_items",
+  "nombre": "Items Clave Acto I - Midgar",
+  "items": [
+    {
+      "id": "baston_odin",
+      "nombre": "Bastón de Odín",
+      "tipo": "objeto_clave_narrativo",
+      "descripcion": "Forjado por los dioses para 'devolver la mente a lo perdido'. No es arma de combate. Único objeto que puede curar a Jörmundgander.",
+      "efecto": "CURAR a Jörmundgander (Fase 3, 15% HP) → devuelve consciencia, detiene rotación inversa, cesa Eclipse",
+      "ubicacion": "Panteón del Rey Dezerto (tras derrotar El Gólem)",
+      "usable_en_combate": true,
+      "solo_vs": "jormungander",
+      "icono": "staff_odin"
+    },
+    {
+      "id": "particulas_estrella",
+      "nombre": "Partículas de Estrella",
+      "tipo": "moneda_viaje_interdimensional",
+      "descripcion": "Fragmentos de luz estelar. Moneda para viajar entre mundos via Bifrost. Otorgadas por Hugin y Munin.",
+      "efecto": "Requeridas para activar portal a Alfheim (Acto II). También usan en crafteo legendario.",
+      "cantidad_inicial": 0,
+      "cantidad_max": 999,
+      "fuentes": [
+        "Curar a Jörmundgander (x50)",
+        "Cofres Alfheim",
+        "Misiones Acto II+",
+        "Boss Rush"
+      ],
+      "icono": "star_particle"
+    },
+    {
+      "id": "llave_panteon",
+      "nombre": "Llave del Panteón",
+      "tipo": "llave_maestra",
+      "descripcion": "Llave antigua que abre el Panteón del Rey Dezerto en el Sanctuaire des Dieux.",
+      "efecto": "Acceso a Boss El Gólem + Bastón de Odín",
+      "ubicacion": "Sanctuaire des Dieux (puzle runas final)",
+      "consumible": true,
+      "icono": "key_ancient"
+    },
+    {
+      "id": "golpe_doble_manual",
+      "nombre": "Manual: Golpe Doble",
+      "tipo": "manual_habilidad",
+      "descripcion": "Enseña la técnica 'Golpe Doble' a Dos. 2 golpes en área, crítico garantizado si objetivo HP < 50%.",
+      "efecto": "Desbloquea definitiva 'Golpe Doble' para Dos",
+      "ubicacion": "Pirámide de Şarpe (cofre central)",
+      "personaje_objetivo": "dos",
+      "consumible": true,
+      "icono": "manual_dual_strike"
+    },
+    {
+      "id": "escama_uroboros",
+      "nombre": "Escama de Uróboros",
+      "tipo": "material_crafteo",
+      "rareza": "epica",
+      "descripcion": "Escama brillante del guardián de la Necrópolis. Contiene energía de ciclos infinitos.",
+      "efecto": "Crafteo: Runas Velocidad/Veneno, Armadura 'Ciclo Eterno'",
+      "fuente": "Derrotar Uróboros (100% drop)",
+      "icono": "scale_ouroboros"
+    },
+    {
+      "id": "esencia_jormungander",
+      "nombre": "Esencia de Jörmundgander",
+      "tipo": "material_crafteo_legendario",
+      "rareza": "legendaria",
+      "descripcion": "Essencia de la Serpiente del Mundo. Poder de rotación mundial y gravedad.",
+      "efecto": "Crafteo: Runas Mundo/Gravedad, Arma 'Eje del Mundo', Accesorio 'Rotación Eterna'",
+      "fuente": "Curar a Jörmundgander (100% drop, solo si se CURA)",
+      "icono": "essence_world_serpent"
+    },
+    {
+      "id": "memoria_serpiente",
+      "nombre": "Memoria de la Serpiente",
+      "tipo": "coleccionable_lore",
+      "rareza": "unica",
+      "descripcion": "Fragmento de consciencia de Jörmundgander. Revela la verdad sobre la rotación inversa y Odín.",
+      "efecto": "Desbloquea entrada Bestiario 'Jörmundgander' + Lore completo + Diálogo oculto Epílogo",
+      "fuente": "Curar a Jörmundgander (100% drop, solo si se CURA)",
+      "icono": "memory_serpent"
+    }
+  ]
+}

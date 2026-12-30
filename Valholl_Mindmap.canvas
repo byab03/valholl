@@ -1,0 +1,149 @@
+{
+  "nodes": [
+    {
+      "id": "valholl-root",
+      "type": "text",
+      "x": 0,
+      "y": 0,
+      "width": 300,
+      "height": 100,
+      "color": "6",
+      "text": "# ⚔️ Valhöll: The Five's Odyssey\n\n**RPG 2D Nórdico**\nRPG Maker MZ • 1280×720\n131 tests ✅ • 6 PRs merged"
+    },
+    {
+      "id": "pilares",
+      "type": "text",
+      "x": -500,
+      "y": 200,
+      "width": 350,
+      "height": 200,
+      "color": "4",
+      "text": "# 🏗️ 3 Pilares de Diseño\n\n1. **Furia Nórdica** — Identidad mecánica\n2. **Estrategia sin táctica** — Iniciativa + Runas + Vínculo + Clima\n3. **Narrativa con consecuencias** — Decisiones morales cambian reinos"
+    },
+    {
+      "id": "acto1",
+      "type": "text",
+      "x": 500,
+      "y": 200,
+      "width": 350,
+      "height": 250,
+      "color": "3",
+      "text": "# 📖 Acto I: El Llamado (MVP)\n\n**Mundos:** Midgard, Alfheim\n**Jefes:** Draugr Rey (12), Reina Ljósálfar (20)\n**Héroes:** Eirik, Sigrid, Fenja\n**Decisión:** Perdonar/matar Cuervo de Odín\n**Duración:** 30–45 min"
+    },
+    {
+      "id": "acto2",
+      "type": "text",
+      "x": 500,
+      "y": 500,
+      "width": 350,
+      "height": 200,
+      "color": "2",
+      "text": "# ⚔️ Acto II: Reinos en Guerra\n\n**Mundos:** Muspelheim, Niflheim\n**Jefes:** Surtur (30), Dragón Escarcha (40)\n**Decisión:** Aliarse gigantes/elfos, sacrificar compañero"
+    },
+    {
+      "id": "acto3",
+      "type": "text",
+      "x": 500,
+      "y": 750,
+      "width": 350,
+      "height": 200,
+      "color": "1",
+      "text": "# 🌅 Acto III: Ocaso de los Dioses\n\n**Mundos:** Helheim, Yggdrasil\n**Jefes:** Hela (55), Odín 3 fases (60)\n**Nuevos héroes:** Brandr, Hvitserk, Einar\n**Decisión:** Liberar/condenar espíritu, destruir/salvar Yggdrasil"
+    },
+    {
+      "id": "dlc1",
+      "type": "text",
+      "x": -500,
+      "y": 500,
+      "width": 350,
+      "height": 300,
+      "color": "5",
+      "text": "# 🌑 DLC 1: Dark Gods\n\n**5 Mundos:** Nidavellir, Svartalfheim, Vanaheim, Niðavellir, Valaskjálf\n**7 Personajes:** Björn, Astor, Hel, Vidar, Nyx, Móði, Sigyn\n**5 Jefes Ocultos** + **Vigía de Odín** (3 fases, Nv.30)\n**Desbloqueo:** Tras Acto I"
+    },
+    {
+      "id": "sistemas",
+      "type": "text",
+      "x": 0,
+      "y": 200,
+      "width": 400,
+      "height": 400,
+      "color": "4",
+      "text": "# ⚙️ 7 Sistemas Nucleares\n\n1. **Furia Nórdica** — +15%/10%, ×2 riesgo, Gloria o Muerte\n2. **Combate Turnos** — Iniciativa, 6 mecánicas\n3. **Runas** — 4-6 slots, 5 rarezas, sinergia ±50%\n4. **Vínculo Épico** — 9 Guardianes × 4 capas\n5. **Clima** — 8 normales + 4 extremos\n6. **Crafteo** — 5 niveles\n7. **Economía Dual** — Oro (consumibles) + Skat (progresión)"
+    },
+    {
+      "id": "heroes",
+      "type": "text",
+      "x": 1000,
+      "y": 200,
+      "width": 300,
+      "height": 450,
+      "color": "6",
+      "text": "# 👥 6 Héroes + 1 Extra\n\n**Eirik** — Berserker (Hacha) → Ragnarök Mode\n**Sigrid** — Valquiria (Lanza) → Grito de Freya\n**Fenja** — Loba (Garras) → Liberación Gleipnir\n**Brandr** — Herrero (Martillo) → Forja Ivaldi\n**Hvitserk** — Chamán (Báculo) → Profecía Nornas\n**Einar** — Domador (Arco) → Ejército Yggdrasil"
+    },
+    {
+      "id": "guardianes",
+      "type": "text",
+      "x": -1000,
+      "y": 200,
+      "width": 300,
+      "height": 300,
+      "color": "5",
+      "text": "# 🐺 9 Guardianes Vínculo\n\nFenrir • Huginn • Jörmungandr\nYmir • Freya • Thor\nLoki • Surtur • Hel\n\n*4 capas cada uno:*\nPasiva → Transformación → Invocación → Aprendibles"
+    },
+    {
+      "id": "mz-plugins",
+      "type": "text",
+      "x": 1000,
+      "y": 700,
+      "width": 300,
+      "height": 300,
+      "color": "1",
+      "text": "# 🔌 Plugins MZ (9)\n\n✅ Valholl_FurySystem.js\n⏳ Valholl_CombatSystem.js\n⏳ Valholl_RuneSystem.js\n⏳ Valholl_BondSystem.js\n⏳ Valholl_WeatherSystem.js\n⏳ Valholl_Economy.js\n⏳ Valholl_Crafting.js\n⏳ Valholl_Dialogue.js\n⏳ Valholl_Save.js\n\n*Header @plugindesc + module.exports + prototipos condicionales*"
+    },
+    {
+      "id": "data-files",
+      "type": "text",
+      "x": -1000,
+      "y": 550,
+      "width": 300,
+      "height": 250,
+      "color": "3",
+      "text": "# 📁 12 JSONs de Datos\n\n**Maps (3):**\n• dlc1_worlds.json\n• acto2_worlds.json\n• acto3_worlds.json\n\n**PBS (9):**\n• dlc1_characters/enemies/runes/encounters\n• acto2_3_characters/enemies"
+    },
+    {
+      "id": "pr-history",
+      "type": "text",
+      "x": 0,
+      "y": 1000,
+      "width": 500,
+      "height": 200,
+      "color": "2",
+      "text": "# 📋 6 PRs Mergeados en `main`\n\n| PR | Contenido |\n|----|-----------|\n| #1 | MVP Acto I |\n| #2 | HUD Furia |\n| #3 | DLC 1 Dark Gods |\n| #4 | Acto II + III |\n| #5 | (DLC) |\n| #6 | **FurySystem MZ** |\n\n**Total:** 131 tests • ~22 commits"
+    },
+    {
+      "id": "pendiente",
+      "type": "text",
+      "x": 0,
+      "y": 1250,
+      "width": 500,
+      "height": 150,
+      "color": "1",
+      "text": "# 🔄 Pendiente: Editor MZ\n\n- Proyecto MZ real + import plugins\n- Mapas 9 mundos (tilesets, eventos)\n- DB: Actores, Enemigos, Skills, Items\n- Diálogos ramificados + decisiones\n- Balance playtest + New Game+\n- DLCs 2–5"
+    }
+  ],
+  "edges": [
+    { "id": "e1", "fromNode": "valholl-root", "toNode": "pilares", "fromSide": "left", "toSide": "right", "toEnd": "arrow", "color": "4" },
+    { "id": "e2", "fromNode": "valholl-root", "toNode": "acto1", "fromSide": "right", "toSide": "left", "toEnd": "arrow", "color": "3" },
+    { "id": "e3", "fromNode": "valholl-root", "toNode": "dlc1", "fromSide": "bottom", "toSide": "top", "toEnd": "arrow", "color": "5" },
+    { "id": "e4", "fromNode": "valholl-root", "toNode": "sistemas", "fromSide": "bottom", "toSide": "top", "toEnd": "arrow", "color": "4" },
+    { "id": "e5", "fromNode": "acto1", "toNode": "acto2", "fromSide": "bottom", "toSide": "top", "toEnd": "arrow", "color": "2" },
+    { "id": "e6", "fromNode": "acto2", "toNode": "acto3", "fromSide": "bottom", "toSide": "top", "toEnd": "arrow", "color": "1" },
+    { "id": "e7", "fromNode": "acto1", "toNode": "dlc1", "fromSide": "left", "toSide": "right", "toEnd": "arrow", "color": "5", "label": "desbloquea" },
+    { "id": "e8", "fromNode": "sistemas", "toNode": "heroes", "fromSide": "right", "toSide": "left", "toEnd": "arrow", "color": "6" },
+    { "id": "e9", "fromNode": "sistemas", "toNode": "guardianes", "fromSide": "left", "toSide": "right", "toEnd": "arrow", "color": "5" },
+    { "id": "e10", "fromNode": "sistemas", "toNode": "mz-plugins", "fromSide": "right", "toSide": "left", "toEnd": "arrow", "color": "1" },
+    { "id": "e11", "fromNode": "sistemas", "toNode": "data-files", "fromSide": "left", "toSide": "right", "toEnd": "arrow", "color": "3" },
+    { "id": "e12", "fromNode": "valholl-root", "toNode": "pr-history", "fromSide": "bottom", "toSide": "top", "toEnd": "arrow", "color": "2" },
+    { "id": "e13", "fromNode": "pr-history", "toNode": "pendiente", "fromSide": "bottom", "toSide": "top", "toEnd": "arrow", "color": "1" }
+  ]
+}

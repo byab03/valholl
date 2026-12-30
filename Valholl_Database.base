@@ -1,0 +1,211 @@
+filters:
+  and:
+    - 'file.hasTag("valholl")'
+    - 'file.ext == "md"'
+
+formulas:
+  # Personajes
+  personaje_acto: 'if(contains(file.name, "Acto I"), "Acto I", if(contains(file.name, "Acto II"), "Acto II", if(contains(file.name, "Acto III"), "Acto III", if(contains(file.name, "DLC"), "DLC 1", "Base"))))'
+  es_jugable: 'if(contains(tags, "jugable"), true, false)'
+  es_jefe: 'if(contains(tags, "jefe"), true, false)'
+
+  # Jefes
+  jefe_nivel: 'if(nivel, nivel, "")'
+  jefe_mundo: 'if(mundo, mundo, "")'
+  jefe_tipo: 'if(tipo, tipo, "normal")'
+
+  # Mundos
+  mundo_acto: 'if(contains(file.name, "Acto I"), "Acto I", if(contains(file.name, "Acto II"), "Acto II", if(contains(file.name, "Acto III"), "Acto III", if(contains(file.name, "DLC"), "DLC 1", ""))))'
+  mundo_nivel_rec: 'if(nivelRecomendado, nivelRecomendado, "")'
+
+  # Sistemas
+  sistema_estado: 'if(contains(file.name, "MZ"), "MZ-ready", if(contains(file.name, "pendiente"), "Pendiente", "Diseñado"))'
+
+  # Progreso
+  progreso_pct: 'if(status == "completed", 100, if(status == "in-progress", 50, 0))'
+
+properties:
+  note.acto:
+    displayName: "Acto"
+  note.tipo:
+    displayName: "Tipo"
+  note.nivel:
+    displayName: "Nivel"
+  note.mundo:
+    displayName: "Mundo"
+  note.rol:
+    displayName: "Rol"
+  note.arma:
+    displayName: "Arma"
+  note.definitiva:
+    displayName: "Definitiva"
+  note.clima:
+    displayName: "Clima"
+  note.nivelRecomendado:
+    displayName: "Nivel Rec."
+  note.tipo_jefe:
+    displayName: "Tipo Jefe"
+  note.mecanica:
+    displayName: "Mecánica"
+  note.recompensa:
+    displayName: "Recompensa"
+  formula.personaje_acto:
+    displayName: "Acto"
+  formula.es_jugable:
+    displayName: "¿Jugable?"
+  formula.es_jefe:
+    displayName: "¿Jefe?"
+  formula.jefe_nivel:
+    displayName: "Nivel"
+  formula.jefe_mundo:
+    displayName: "Mundo"
+  formula.jefe_tipo:
+    displayName: "Tipo"
+  formula.mundo_acto:
+    displayName: "Acto"
+  formula.mundo_nivel_rec:
+    displayName: "Nivel Rec."
+  formula.sistema_estado:
+    displayName: "Estado"
+  formula.progreso_pct:
+    displayName: "% Progreso"
+
+views:
+  - type: table
+    name: "📋 Personajes (Jugables + Jefes)"
+    filters:
+      or:
+        - 'contains(tags, "jugable")'
+        - 'contains(tags, "jefe")'
+    order:
+      - file.name
+      - formula.personaje_acto
+      - formula.es_jugable
+      - formula.es_jefe
+      - note.rol
+      - note.arma
+      - note.definitiva
+      - formula.jefe_nivel
+      - formula.jefe_mundo
+    sort:
+      - property: formula.personaje_acto
+        direction: ASC
+      - property: formula.es_jugable
+        direction: DESC
+      - property: file.name
+        direction: ASC
+    summaries:
+      formula.jefe_nivel: Average
+
+  - type: table
+    name: "🗺️ Mundos por Acto"
+    filters:
+      and:
+        - 'contains(tags, "mundo")'
+    order:
+      - file.name
+      - formula.mundo_acto
+      - formula.mundo_nivel_rec
+      - note.tipo
+      - note.clima
+    sort:
+      - property: formula.mundo_acto
+        direction: ASC
+      - property: formula.mundo_nivel_rec
+        direction: ASC
+    summaries:
+      formula.mundo_nivel_rec: Average
+
+  - type: table
+    name: "⚔️ Jefes por Mundo"
+    filters:
+      and:
+        - 'contains(tags, "jefe")'
+    order:
+      - file.name
+      - formula.jefe_mundo
+      - formula.jefe_nivel
+      - formula.jefe_tipo
+      - note.mecanica
+      - note.recompensa
+    sort:
+      - property: formula.jefe_mundo
+        direction: ASC
+      - property: formula.jefe_nivel
+        direction: ASC
+
+  - type: table
+    name: "👥 6 Héroes Principales + Extra"
+    filters:
+      and:
+        - 'contains(tags, "jugable")'
+        - 'contains(tags, "heroe-principal")'
+    order:
+      - file.name
+      - note.rol
+      - note.arma
+      - note.definitiva
+    sort:
+      - property: file.name
+        direction: ASC
+
+  - type: cards
+    name: "🎨 Gallery: Personajes"
+    filters:
+      or:
+        - 'contains(tags, "jugable")'
+        - 'contains(tags, "jefe")'
+    order:
+      - file.name
+      - note.rol
+      - note.arma
+      - formula.personaje_acto
+
+  - type: kanban
+    name: "📋 Kanban: Progreso por Acto/DLC"
+    groupBy:
+      property: note.acto
+      direction: ASC
+    groupOrder:
+      - "Acto I"
+      - "Acto II"
+      - "Acto III"
+      - "DLC 1"
+      - "Sistemas"
+      - "Pendiente"
+    order:
+      - file.name
+      - note.tipo
+      - formula.sistema_estado
+      - formula.progreso_pct
+    sort:
+      - property: formula.progreso_pct
+        direction: DESC
+      - property: file.name
+        direction: ASC
+
+  - type: table
+    name: "🔌 Plugins MZ - Estado"
+    filters:
+      and:
+        - 'contains(tags, "plugin-mz")'
+    order:
+      - file.name
+      - formula.sistema_estado
+      - note.tipo
+    sort:
+      - property: formula.sistema_estado
+        direction: DESC
+      - property: file.name
+        direction: ASC
+
+  - type: list
+    name: "📝 Todas las Notas Valhöll"
+    order:
+      - file.name
+      - formula.personaje_acto
+      - formula.mundo_acto
+      - formula.sistema_estado
+    sort:
+      - property: file.name
+        direction: ASC

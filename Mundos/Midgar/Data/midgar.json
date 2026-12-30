@@ -1,0 +1,100 @@
+{
+  "id": "midgar",
+  "name": "Midgar",
+  "description": "El mundo de los humanos, donde el destino se teje y se rompe. Sufre una rotación inversa que provoca el Eclipse.",
+  "act": "Acto I",
+  "recommendedLevel": 1,
+  "baseClimate": "Eclipse",
+  "startZone": "valkar_base",
+  "zones": [
+    {
+      "id": "valkar_base",
+      "name": "Valkar (Base Inicial)",
+      "description": "Asentamiento en las faldas del Volcán Uhlí. Hogar de Valkar, mentor del grupo. Tutorial y presentación de la trama.",
+      "encounterRate": 0,
+      "isSafeZone": true,
+      "npcs": ["valkar", "hugin", "munin"],
+      "events": ["prologo_flashback", "presentacion_valkar", "explicacion_eclipse", "partida_kaarenam"]
+    },
+    {
+      "id": "volcan_uhli",
+      "name": "Volcán Uhlí",
+      "description": "Elemento disruptor. Zona de transición con enemigos de fuego/roca. Introduce mecánica de clima extremo.",
+      "encounterRate": 20,
+      "enemies": ["elemental_fuego", "golem_roca", "salamanque"],
+      "events": ["elemento_disruptor"]
+    },
+    {
+      "id": "kaarenam_ciudad",
+      "name": "Kaarenam (Ciudad Antigua)",
+      "description": "Ciudad milenaria, centro de la Parte II. Sanctuaire des Dieux y Panteón del Rey Dezerto.",
+      "encounterRate": 0,
+      "isSafeZone": true,
+      "npcs": ["dos", "habitantes_kaarenam"],
+      "events": ["llegada_kaarenam", "historia_panteon_rey_dezerto", "presentacion_sanctuaire", "recuento_vida_dos"]
+    },
+    {
+      "id": "sanctuaire_des_dieux",
+      "name": "Sanctuaire des Dieux",
+      "description": "Dungeon Parte II. Templos ruinosos con puzles de runas. Llave al Panteón del Rey Dezerto.",
+      "encounterRate": 25,
+      "enemies": ["espectro_guardián", "golem_menor", "runa_viva"],
+      "events": ["entrada_sanctuaire", "puzles_runas", "llave_panteon"]
+    },
+    {
+      "id": "panteon_rey_dezerto",
+      "name": "Panteón del Rey Dezerto",
+      "description": "Cámara final del Sanctuaire. Boss: El Gólem. Contiene El Bastón de Odín.",
+      "encounterRate": 0,
+      "boss": "el_golem",
+      "events": ["boss_el_golem", "obtencion_baston_odin"]
+    },
+    {
+      "id": "piramide_sarpe",
+      "name": "Pirámide de Şarpe",
+      "description": "Dungeon Parte III. Trampas, plataformas móviles. Aprender Golpe Doble. Dos se une aquí.",
+      "encounterRate": 30,
+      "enemies": ["momia_guerrera", "trampa_runica", "escarabeo_gigante"],
+      "events": ["presentacion_piramide", "aprender_golpe_doble", "dos_se_une", "persecucion_uroboros"]
+    },
+    {
+      "id": "necropolis_serpenta",
+      "name": "La Necrópolis Serpenta",
+      "description": "Mazmorra final Parte III. Enjambres de Necrófagos. Aposentos de Jörmundgander.",
+      "encounterRate": 35,
+      "enemies": ["necrofago", "espectro_serpiente", "guardian_necropolis"],
+      "events": ["escape_necrofagos", "entrada_aposentos_jormungander"]
+    },
+    {
+      "id": "aposentos_jormungander",
+      "name": "Aposentos de Jörmundgander",
+      "description": "Cámara final Acto I. Boss Final: Jörmundgander (Serpiente del Mundo). Mecánica: Curar con Bastón de Odín, NO matar.",
+      "encounterRate": 0,
+      "boss": "jormungander",
+      "events": ["boss_jormungander_fase1", "boss_jormungander_fase2", "boss_jormungander_fase3_curacion", "eleccion_moral"]
+    }
+  ],
+  "transitions": [
+    { "from": "valkar_base", "to": "volcan_uhli", "condition": "complete_prologo" },
+    { "from": "volcan_uhli", "to": "kaarenam_ciudad", "condition": "complete_volcan" },
+    { "from": "kaarenam_ciudad", "to": "sanctuaire_des_dieux", "condition": "enter_sanctuaire" },
+    { "from": "sanctuaire_des_dieux", "to": "panteon_rey_dezerto", "condition": "have_key_panteon" },
+    { "from": "panteon_rey_dezerto", "to": "piramide_sarpe", "condition": "have_baston_odin" },
+    { "from": "piramide_sarpe", "to": "necropolis_serpenta", "condition": "defeat_uroboros" },
+    { "from": "necropolis_serpenta", "to": "aposentos_jormungander", "condition": "clear_necropolis" }
+  ],
+  "keyItems": [
+    "baston_odin",
+    "particulas_estrella",
+    "llave_panteon",
+    "golpe_doble_manual"
+  ],
+  "narrativeBeats": [
+    "prologo_flashback",
+    "parte1_valkar_eclipse",
+    "parte2_kaarenam_sanctuaire_golem_baston",
+    "parte3_piramide_dos_uroboros_necropolis",
+    "final_jormungander_curacion",
+    "epilogo_hugin_munin_alfheim"
+  ]
+}

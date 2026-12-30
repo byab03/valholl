@@ -1,20 +1,20 @@
 const fs = require("fs");
 const path = require("path");
 
-const pbsDir = path.join(__dirname, "../data/pbs");
+const dataDir = path.join(__dirname, "../Mundos/Alfheim/Data");
 
 function loadAlfheimCharacters() {
-  const text = fs.readFileSync(path.join(pbsDir, "acto1_alfheim_characters.json"), "utf8");
+  const text = fs.readFileSync(path.join(dataDir, "acto1_alfheim_characters.json"), "utf8");
   return JSON.parse(text);
 }
 
 function loadAlfheimEnemies() {
-  const text = fs.readFileSync(path.join(pbsDir, "acto1_alfheim_enemies.json"), "utf8");
+  const text = fs.readFileSync(path.join(dataDir, "acto1_alfheim_enemies.json"), "utf8");
   return JSON.parse(text);
 }
 
 function loadAlfheimKeyItems() {
-  const text = fs.readFileSync(path.join(pbsDir, "acto1_alfheim_key_items.json"), "utf8");
+  const text = fs.readFileSync(path.join(dataDir, "acto1_alfheim_key_items.json"), "utf8");
   return JSON.parse(text);
 }
 
@@ -65,7 +65,8 @@ test("Alfheim items clave: Runas Luz, Lluvia Estrellas Esencia, Partículas Estr
 test("Alfheim encuentros definidos para las 4 zonas", () => {
   const fs = require("fs");
   const path = require("path");
-  const text = fs.readFileSync(path.join(pbsDir, "acto1_alfheim_encounters.json"), "utf8");
+  const dataDir = path.join(__dirname, "../Mundos/Alfheim/Data");
+  const text = fs.readFileSync(path.join(dataDir, "acto1_alfheim_encounters.json"), "utf8");
   const data = JSON.parse(text);
   expect(data.encuentros).toBeDefined();
   const zonas = [...new Set(data.encuentros.map(e => e.zona))];

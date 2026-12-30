@@ -1,0 +1,72 @@
+{
+  "id": "alfheim",
+  "name": "Alfheim",
+  "description": "Reino de los Elfos de la Luz. Bañado por la eterna Lluvia de Estrellas, donde las Partículas de Estrella flotan en el aire. Santuario de los Vanir y hogar de la Reina Ljósálfar.",
+  "act": "Acto I",
+  "recommendedLevel": 20,
+  "baseClimate": "Lluvia de Estrellas",
+  "startZone": "alfheim_ciudad",
+  "zones": [
+    {
+      "id": "alfheim_ciudad",
+      "name": "Ciudad de la Luz Eterna (Alfheim)",
+      "description": "Capital élfica bañada por la Lluvia de Estrellas. Torres de cristal, jardines flotantes, Partículas de Estrella danzando en el aire. Hogar de los Elfos de la Luz y el dios Freyr.",
+      "encounterRate": 0,
+      "isSafeZone": true,
+      "npcs": ["freyr", "andlang", "elfos_luz_ciudadanos"],
+      "events": ["llegada_bifrost", "presentacion_freyr", "explicacion_lluvia_estrellas", "particulas_estrella_abundantes", "partida_praetorium"],
+      "clima": "Lluvia de Estrellas",
+      "particulasEstrellaDensity": "alta"
+    },
+    {
+      "id": "praetorium_dryadalis",
+      "name": "Praetorium Dryadalis",
+      "description": "Antiguo templo élfico convertido en dungeon. Puzles de luz y runas que deben resolverse manipulando haces de luz estelar. Los Elfos de la Luz custodian sus secretos.",
+      "encounterRate": 25,
+      "enemies": ["elfo_luz_guardián", "runa_viva_luz", "espectro_dryadalis"],
+      "events": ["entrada_praetorium", "puzles_luz_runas", "mecanica_luz_combate", "encontrar_vidblainn"],
+      "clima": "Lluvia de Estrellas",
+      "puzzleType": "luz_runas",
+      "particulasEstrellaDensity": "media"
+    },
+    {
+      "id": "vidblainn",
+      "name": "Víðbláinn (Santuario de Yggdrasil)",
+      "description": "Santuario sagrado donde las raíces de Yggdrasil tocan Alfheim. Las Partículas de Estrella se concentran aquí. Conexión directa con el Árbol Mundial.",
+      "encounterRate": 10,
+      "enemies": ["guardián_vidblainn", "espíritu_yggdrasil"],
+      "events": ["llegada_vidblainn", "conexion_yggdrasil", "concentracion_particulas_estrella", "preparacion_boss_final"],
+      "clima": "Lluvia de Estrellas",
+      "particulasEstrellaDensity": "muy_alta",
+      "isSafeZone": true
+    },
+    {
+      "id": "reina_ljosalfar_arena",
+      "name": "Sala del Trono de la Reina Ljósálfar",
+      "description": "Cámara final del Praetorium. La Reina Ljósálfar espera, su luz cegadora poniendo a prueba a los visitantes. Puzles de luz y runas integrados EN el combate.",
+      "encounterRate": 0,
+      "boss": "reina_ljosalfar",
+      "events": ["boss_reina_ljosalfar_fase1", "boss_reina_ljosalfar_fase2_puzles", "boss_reina_ljosalfar_fase3_invocacion", "decision_moral_elfos_luz_oscuro"],
+      "clima": "Lluvia de Estrellas",
+      "particulasEstrellaDensity": "máxima"
+    }
+  ],
+  "transitions": [
+    { "from": "alfheim_ciudad", "to": "praetorium_dryadalis", "condition": "complete_llegada_bifrost" },
+    { "from": "praetorium_dryadalis", "to": "vidblainn", "condition": "complete_puzles_luz" },
+    { "from": "vidblainn", "to": "reina_ljosalfar_arena", "condition": "ready_for_boss" }
+  ],
+  "keyItems": [
+    "runas_luz",
+    "lluvia_estrellas_esencia",
+    "particulas_estrella",
+    "corona_ljosalfar"
+  ],
+  "narrativeBeats": [
+    "llegada_bifrost",
+    "exploracion_ciudad_lluvia_estrellas",
+    "dungeon_praetorium_puzles_luz",
+    "boss_reina_ljosalfar_puzles_combate",
+    "decision_moral_elfos_luz_oscuro"
+  ]
+}

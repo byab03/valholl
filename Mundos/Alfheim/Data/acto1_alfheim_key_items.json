@@ -1,0 +1,73 @@
+{
+  "id": "acto1_alfheim_key_items",
+  "nombre": "Items Clave Acto I - Alfheim",
+  "items": [
+    {
+      "id": "runas_luz",
+      "nombre": "Runas de Luz",
+      "tipo": "runa_tipo_luz",
+      "descripcion": "Runas de elemento Luz desbloqueadas tras completar puzles del Praetorium. Permiten crafteo de runas de luz y habilidades de luz.",
+      "efecto": "Desbloquea: Runas Ofensivas Luz, Runas Defensivas Luz, Runas Soporte Luz. Requeridas para crafteo equipo élfico.",
+      "ubicacion": "Praetorium Dryadalis (puzles finales)",
+      "consumible": false,
+      "rareza": "épica"
+    },
+    {
+      "id": "lluvia_estrellas_esencia",
+      "nombre": "Esencia de Lluvia de Estrellas",
+      "tipo": "material_crafteo_legendario",
+      "rareza": "legendaria",
+      "descripcion": "Esencia condensada de la Lluvia de Estrellas de Alfheim. Poder puro de Yggdrasil.",
+      "efecto": "Crafteo: Arma Fylgja 'Luz de las Estrellas', Armadura 'Manto Estelar', Runas Luz Legendarias. Requerida para acceso postgame Alfheim.",
+      "fuente": "Derrotar Reina Ljósálfar (100% drop), Cofres Alfheim (raro)",
+      "icono": "star_rain_essence"
+    },
+    {
+      "id": "particulas_estrella",
+      "nombre": "Partículas de Estrella",
+      "tipo": "moneda_viaje_interdimensional",
+      "descripcion": "Fragmentos de luz estelar. Moneda para viaje interdimensional (Bifrost). Abundantes en Alfheim.",
+      "efecto": "Requeridas para: Activar portales Bifrost, Crafteo legendario Alfheim, Comercio con elfos. Drop rate aumentado en Alfheim (x3 vs otros mundos).",
+      "cantidad_max": 999,
+      "fuentes": [
+        "Derrotar enemigos en Alfheim (común)",
+        "Cofres Alfheim (garantizado)",
+        "Misiones Alfheim (recompensa principal)",
+        "Derrotar Reina Ljósálfar (x100)"
+      ],
+      "icono": "star_particle"
+    },
+    {
+      "id": "corona_ljosalfar",
+      "nombre": "Corona de la Reina Ljósálfar",
+      "tipo": "recompensa_jefe / accesorio_legendario",
+      "rareza": "legendaria",
+      "descripcion": "Corona de la Reina de los Elfos de la Luz. Contiene un fragmento de su autoridad sobre la Luz de Alfheim.",
+      "efecto": "Equipable: +30% RES Luz, +20% ATK Mágico, Inmunidad a Ceguera. Desbloquea: Zona postgame Alfheim 'Jardín de las Nornas', Acceso a tienda élfica legendaria.",
+      "ubicacion": "Reina Ljósálfar (100% drop al derrotar)",
+      "consumible": false,
+      "icono": "crown_ljosalfar"
+    },
+    {
+      "id": "runas_luz_manual",
+      "nombre": "Manual: Runas de Luz Avanzadas",
+      "tipo": "manual_habilidad",
+      "descripcion": "Enseña runas de luz de alto nivel: 'Prisma Refractor', 'Lente de Enfoque', 'Espejo de la Verdad'. Requiere Runas de Luz básicas desbloqueadas.",
+      "efecto": "Desbloquea 3 runas de luz épicas en crafteo. Requiere Runas de Luz básicas.",
+      "ubicacion": "Víðbláinn (cofre guardado por Guardián de Víðbláinn)",
+      "consumible": true,
+      "requisito": "Tener 'Runas de Luz' desbloqueadas",
+      "icono": "manual_light_runes"
+    },
+    {
+      "id": "espejo_prismatico",
+      "nombre": "Espejo Prismático de Andlang",
+      "tipo": "objeto_clave_puzle",
+      "descripcion": "Espejo entregado por Andlang. Refracta la luz en 7 colores. Requerido para resolver puzles avanzados del Praetorium y combate final contra Reina Ljósálfar.",
+      "efecto": "Requerido para: Puzles fase 2-3 Reina Ljósálfar, Acceso a cofres secretos Praetorium, Activar modo 'Luz Pura' en puzles.",
+      "ubicacion": "Andlang (entrega al llegar a Praetorium)",
+      "consumible": false,
+      "icono": "prism_mirror"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "id": "acto1_midgar_enemies",
+  "nombre": "Enemigos y Jefes Acto I - Midgar (Historia Real Notion)",
+  "enemigos_comunes": [
+    {
+      "id": "elemental_fuego",
+      "nombre": "Elemental de Fuego",
+      "nivel": 5,
+      "stats": { "hp": 80, "mp": 40, "atk": 12, "def": 8, "agi": 10 },
+      "debilidad": "agua/hielo",
+      "zona": "volcan_uhli"
+    },
+    {
+      "id": "golem_roca",
+      "nombre": "Gólem de Roca",
+      "nivel": 6,
+      "stats": { "hp": 120, "mp": 20, "atk": 14, "def": 16, "agi": 5 },
+      "debilidad": "agua/magia",
+      "zona": "volcan_uhli"
+    },
+    {
+      "id": "salamanque",
+      "nombre": "Salamanque",
+      "nivel": 5,
+      "stats": { "hp": 70, "mp": 30, "atk": 10, "def": 6, "agi": 14 },
+      "debilidad": "agua/tierra",
+      "zona": "volcan_uhli"
+    },
+    {
+      "id": "espectro_guardian",
+      "nombre": "Espectro Guardián",
+      "nivel": 12,
+      "stats": { "hp": 150, "mp": 80, "atk": 16, "def": 10, "agi": 12 },
+      "debilidad": "luz/sagrado",
+      "zona": "sanctuaire_des_dieux"
+    },
+    {
+      "id": "golem_menor",
+      "nombre": "Gólem Menor",
+      "nivel": 11,
+      "stats": { "hp": 200, "mp": 30, "atk": 14, "def": 18, "agi": 6 },
+      "debilidad": "magia/agua",
+      "zona": "sanctuaire_des_dieux"
+    },
+    {
+      "id": "runa_viva",
+      "nombre": "Runa Viva",
+      "nivel": 10,
+      "stats": { "hp": 100, "mp": 100, "atk": 12, "def": 8, "agi": 10 },
+      "debilidad": "físico/roto",
+      "zona": "sanctuaire_des_dieux"
+    },
+    {
+      "id": "momia_guerrera",
+      "nombre": "Momia Guerrera",
+      "nivel": 16,
+      "stats": { "hp": 180, "mp": 40, "atk": 18, "def": 14, "agi": 8 },
+      "debilidad": "fuego/luz",
+      "zona": "piramide_sarpe"
+    },
+    {
+      "id": "trampa_runica",
+      "nombre": "Trampa Rúnica",
+      "nivel": 15,
+      "stats": { "hp": 60, "mp": 80, "atk": 20, "def": 5, "agi": 12 },
+      "debilidad": "dispel/magia",
+      "zona": "piramide_sarpe"
+    },
+    {
+      "id": "escarabeo_gigante",
+      "nombre": "Escarabeo Gigante",
+      "nivel": 14,
+      "stats": { "hp": 160, "mp": 30, "atk": 16, "def": 16, "agi": 10 },
+      "debilidad": "hielo/veneno",
+      "zona": "piramide_sarpe"
+    },
+    {
+      "id": "necrofago",
+      "nombre": "Necrófago",
+      "nivel": 17,
+      "stats": { "hp": 120, "mp": 20, "atk": 15, "def": 10, "agi": 14 },
+      "debilidad": "fuego/luz/área",
+      "zona": "necropolis_serpenta",
+      "es_enjambre": true
+    },
+    {
+      "id": "espectro_serpiente",
+      "nombre": "Espectro Serpiente",
+      "nivel": 18,
+      "stats": { "hp": 140, "mp": 60, "atk": 16, "def": 12, "agi": 10 },
+      "debilidad": "luz/rayo",
+      "zona": "necropolis_serpenta"
+    },
+    {
+      "id": "guardian_necropolis",
+      "nombre": "Guardián de la Necrópolis",
+      "nivel": 19,
+      "stats": { "hp": 250, "mp": 80, "atk": 20, "def": 18, "agi": 8 },
+      "debilidad": "magia/rostro",
+      "zona": "necropolis_serpenta"
+    },
+    {
+      "id": "espectro_midgar",
+      "nombre": "Espectro de Midgar",
+      "nivel": 22,
+      "stats": { "hp": 180, "mp": 100, "atk": 22, "def": 14, "agi": 12 },
+      "debilidad": "luz/sagrado",
+      "invocado_por": "jormungander",
+      "es_add": true
+    }
+  ],
+  "jefes": [
+    {
+      "id": "el_golem",
+      "nombre": "El Gólem",
+      "tipo": "boss_parte2",
+      "mundo": "midgar",
+      "zona": "panteon_rey_dezerto",
+      "nivel": 15,
+      "stats": {
+        "hp": 500,
+        "mp": 200,
+        "atk": 22,
+        "def": 25,
+        "agi": 8
+      },
+      "habilidades": [
+        "Puño de Piedra",
+        "Explosión Rúnica",
+        "Cambio de Modo",
+        "Escudo del Panteón"
+      ],
+      "mecanica_unica": "Cambia modo cada 3 turnos: Modo Piedra (DEF +100%, ATK -50%) ↔ Modo Magia (ATK +100%, DEF -50%)",
+      "recompensa": "El Bastón de Odín (Objeto Clave Narrativa)",
+      "logro": "Go Go Gólem",
+      "fases": 1
+    },
+    {
+      "id": "uroboros",
+      "nombre": "Uróboros",
+      "tipo": "mini_boss_parte3",
+      "mundo": "midgar",
+      "zona": "piramide_sarpe",
+      "nivel": 18,
+      "stats": {
+        "hp": 400,
+        "mp": 150,
+        "atk": 25,
+        "def": 18,
+        "agi": 22
+      },
+      "habilidades": [
+        "Espiral Venenosa",
+        "Cola Constrictora",
+        "Persecución Implacable",
+        "Mudanza de Piel"
+      ],
+      "mecanica_unica": "Persecución forzada en arena móvil (8 turnos máx antes de wipe)",
+      "recompensa": "Escama de Uróboros + Acceso La Necrópolis Serpenta",
+      "logro": "Menos mal que la cola vuelve a crecer",
+      "fases": 1
+    },
+    {
+      "id": "jormungander",
+      "nombre": "Jörmundgander",
+      "tipo": "boss_final_acto1",
+      "mundo": "midgar",
+      "zona": "aposentos_jormungander",
+      "nivel": 25,
+      "stats": {
+        "hp": 1200,
+        "mp": 400,
+        "atk": 35,
+        "def": 28,
+        "agi": 20
+      },
+      "habilidades": [
+        "Colmillo del Mundo",
+        "Espiral Gravitacional",
+        "Aura de Rotación Inversa",
+        "Llamado de los Caídos"
+      ],
+      "mecanica_unica": "3 Fases + Elección Moral: NO MATAR → Usar Bastón de Odín para CURAR (devuelve consciencia). Matar = final trágico, sin Alfheim.",
+      "recompensa_curacion": "Partículas de Estrella x50 + Acceso Alfheim + Logro 'Defensor de Midgar' + Esencia Jörmundgander",
+      "recompensa_matar": "Final trágico, Eclipse cesa pero Midgar inestable, sin Partículas Estrella, Alfheim inaccesible",
+      "logro": "Defensor de Midgar",
+      "fases": 3,
+      "fase_1": { "hp_inicio": 100, "hp_fin": 66, "habilidades": ["Colmillo del Mundo", "Espiral Gravitacional", "Aura Rotación Inversa"] },
+      "fase_2": { "hp_inicio": 66, "hp_fin": 33, "habilidades": ["Llamado de los Caídos (3 Espectros/4 turnos)", "Espiral Gravitacional 5x5 + aturdimiento", "Escamas Obsidiana (DEF fís +50%, DEB mág -50%)"] },
+      "fase_3": { "hp_inicio": 33, "hp_fin": 0, "habilidades": ["Rotación Inversa cada turno", "Colapso Mundial (carga 2 turnos = wipe)", "Ventana 15% HP: Bastón Odín CURA"] }
+    }
+  ]
+}

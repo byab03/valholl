@@ -1,0 +1,147 @@
+{
+  "id": "acto1_characters",
+  "nombre": "Personajes Acto I - Midgar (Historia Real Notion)",
+  "protagonistas": [
+    {
+      "id": "uno",
+      "nombre": "Uno",
+      "tipo": "protagonista",
+      "rol": "Elegido / Portador del Bastón",
+      "arma": "Bastón de Odín (invoca/runas) + Espada rúnica",
+      "definitiva": "Voluntad de los Caídos",
+      "stats": { "hp": 100, "mp": 80, "atk": 12, "def": 8, "agi": 12 },
+      "edad": 22,
+      "trasfondo": "Trauma infantil: desaparición figura paterna. Flashback: '¡No te vayas! ¡No me dejes solo!' Motor emocional del viaje.",
+      "habilidades": [
+        "Golpe Rúnico",
+        "Invocación: Bastón de Odín",
+        "Destello de Memoria",
+        "Vínculo: Dos"
+      ],
+      "arco_narrativo": [
+        "Prólogo: Flashback trauma",
+        "Parte I: Valkar, Eclipse, partida Kaarenam",
+        "Parte II: Obtiene Bastón Odín",
+        "Parte III: Cura Jörmundgander",
+        "Epílogo: Hugin/Munin → Alfheim"
+      ],
+      "vinculo_epico": {
+        "principal": "Fenrir",
+        "desbloqueable": ["Huginn", "Munin"]
+      }
+    },
+    {
+      "id": "dos",
+      "nombre": "Dos",
+      "tipo": "compañero",
+      "rol": "Errante / Buscador",
+      "arma": "Dagas gemelas + Arcano",
+      "definitiva": "Golpe Doble",
+      "stats": { "hp": 90, "mp": 70, "atk": 14, "def": 7, "agi": 15 },
+      "se_une": "Parte III (Pirámide de Şarpe)",
+      "trasfondo": "Errante misterioso, conoce Kaarenam. Recuento de vida doloroso, meta clara. Se une tras aprender Golpe Doble.",
+      "habilidades": [
+        "Daga Sombría",
+        "Golpe Doble (Definitiva)",
+        "Paso Etereo",
+        "Vínculo: Uno"
+      ],
+      "arco_narrativo": [
+        "Parte II: Presentación Kaarenam, recuento vida, metas",
+        "Parte III: Se une, aprende Golpe Doble",
+        "Epílogo: Parte a Alfheim con Uno y Fylgja"
+      ]
+    }
+  ],
+  "compañeros_epilogo": [
+    {
+      "id": "fylgja",
+      "nombre": "Fylgja",
+      "tipo": "compañera_espiritual",
+      "rol": "Guardián Espiritual / Guía",
+      "arma": "Luz de las Estrellas",
+      "definitiva": "Lluvia de Estrellas",
+      "stats": { "hp": 80, "mp": 100, "atk": 10, "def": 6, "agi": 16 },
+      "se_une": "Epílogo Acto I",
+      "trasfondo": "Entidad espiritual vinculada a Partículas de Estrella y Lluvia de Estrellas de Alfheim. Guía hacia Alfheim.",
+      "habilidades": [
+        "Partícula de Estrella",
+        "Lluvia de Estrellas (Definitiva)",
+        "Guía Astral",
+        "Vínculo: Alfheim"
+      ]
+    }
+  ],
+  "npcs_clave": [
+    {
+      "id": "valkar",
+      "nombre": "Valkar",
+      "rol": "Guardián del Volcán / Mentor",
+      "ubicacion": "Valkar (Base Inicial)",
+      "funcion": [
+        "Presenta Uno y Dos",
+        "Explica Eclipse + Rotación Inversa + Jörmundgander",
+        "Menciona Kaarenam, Bastón Odín, Hugin/Munin",
+        "Envía grupo a Kaarenam"
+      ],
+      "dialogos_clave": [
+        "El Eclipse no es natural. Es una herida en el mundo.",
+        "No busques matar a la Serpiente. Busca devolverle su mente. El Bastón de Odín no hiere: cura."
+      ]
+    },
+    {
+      "id": "hugin",
+      "nombre": "Hugin",
+      "rol": "Mensajero de Odín / Guía Cósmico",
+      "pareja": "Munin",
+      "funcion": [
+        "Epílogo: Explica viaje entre mundos",
+        "Otorga Partículas de Estrella",
+        "Desbloquea Alfheim"
+      ],
+      "dialogo": "El pensamiento vuela lejos. Midgar ha dejado de girar al revés. Alfheim los espera."
+    },
+    {
+      "id": "munin",
+      "nombre": "Munin",
+      "rol": "Mensajero de Odín / Guía Cósmico",
+      "pareja": "Hugin",
+      "funcion": [
+        "Epílogo: Explica viaje entre mundos",
+        "Otorga Partículas de Estrella",
+        "Desbloquea Alfheim"
+      ],
+      "dialogo": "La memoria nunca olvida el camino. La Lluvia de Estrellas cae sobre quienes cruzan el Bifrost."
+    }
+  ],
+  "jefes": [
+    {
+      "id": "el_golem",
+      "nombre": "El Gólem",
+      "rol": "Guardián del Panteón",
+      "tipo": "boss_parte2",
+      "nivel": 15,
+      "mecanica": "Cambia modo Piedra (DEF↑) ↔ Magia (ATK↑) c/ 3 turnos",
+      "recompensa": "Bastón de Odín"
+    },
+    {
+      "id": "uroboros",
+      "nombre": "Uróboros",
+      "rol": "Guardián Necrópolis Serpenta",
+      "tipo": "mini_boss_parte3",
+      "nivel": 18,
+      "mecanica": "Persecución arena móvil (8 turnos máx)",
+      "recompensa": "Escama Uróboros + Acceso Necrópolis"
+    },
+    {
+      "id": "jormungander",
+      "nombre": "Jörmundgander",
+      "rol": "Serpiente del Mundo / Boss Final Acto I",
+      "tipo": "boss_final_acto1",
+      "nivel": 25,
+      "mecanica": "3 Fases + Elección Moral: CURAR con Bastón Odín (NO matar)",
+      "recompensa_curacion": "Partículas Estrella x50 + Alfheim + Logro 'Defensor Midgar'",
+      "lore": "Serpiente del Mundo, cubre Midgar, rota el mundo. Controlada por Odín. Enferma, no malvada."
+    }
+  ]
+}

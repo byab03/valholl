@@ -1,15 +1,15 @@
 ---
-title: "Draugr Rey — Jefe Acto I"
+title: "Draugr Rey — [DEPRECADO] Boss de Prueba Original"
 tags:
   - valholl
   - jefe
-  - acto-1
-acto: "Acto I"
-mundo: "Midgard"
+  - deprecated
+  - test-content
+acto: "Acto I (PRUEBA - ELIMINADO)"
+mundo: "Midgar (VERSIÓN TEST)"
 nivel: 12
-tipo_jefe: "jefe_acto"
-mecanica: "Invoca draugrs cada 3 turnos, aura de frío reduce furia"
-recompensa: "Corona de Hielo (acceso a Alfheim), 500 Oro, 50 Skat"
+tipo_jefe: "jefe_test_obsoleto"
+nota: "Este boss era de PRUEBA. La historia real de Notion tiene a Jörmundgander como boss final del Acto I. Ver Jormungander.md"
 stats:
   hp: 300
   mp: 100
@@ -22,42 +22,53 @@ habilidades:
   - Aura de Niflheim
 ---
 
-# 💀 Draugr Rey — Jefe Acto I
+# ⚠️ Draugr Rey — **CONTENIDO DE PRUEBA (ELIMINADO)**
 
-> [!quote] "El frío no olvida. El frío no perdona."
-
-## Ficha
-| Atributo | Valor |
-|----------:|-------|
-| **Acto** | Acto I |
-| **Mundo** | [[Midgard]] |
-| **Nivel** | 12 |
-| **Tipo** | Jefe de Acto |
-
-## Stats
-- **HP:** 300 | **MP:** 100
-- **ATK:** 18 | **DEF:** 14 | **AGI:** 10
-
-## Habilidades
-- **Golpe Helado** — Daño hielo + reduce furia objetivo -20%
-- **Llamada de los Caídos** — Invoca 2 Draugrs (cada 3 turnos)
-- **Aura de Niflheim** — Pasiva: todos los aliados pierden 5 furia/turno
-
-## Mecánica Principal
-> [!warning] Gestión de Furia
-> El combate gira en torno a **mantener furia alta** a pesar del drenaje constante. Usa objetos/skills que generen furia o protejan contra drenaje.
-
-## Recompensas
-- **Corona de Hielo** — Llave para [[Alfheim]]
-- **500 Oro** + **50 Skat**
-- **Esencia de Draugr** — Material crafteo (runas hielo)
-
-## Estrategia Recomendada
-1. **Sigrid** — Escudo de Valhalla protege del drenaje de furia
-2. **Eirik** — Frenesí para burst rápido antes de invocaciones
-3. **Fenja** — Aullido Gélido ralentiza adds
-4. **Objetos** — Pociones de Furia cada 2 turnos
+> [!warning] **ESTE BOSS ERA DE PRUEBA Y YA NO EXISTE EN LA HISTORIA REAL**
+> 
+> El **VERDADERO boss final del Acto I (Midgar) es Jörmundgander** (Serpiente del Mundo, Nv.25).
+> Ver: `Jormungander.md`
 
 ---
 
-*Ver también: [[Valholl_GDD_Estado_Completo]], [[Valholl_Database.base]], [[Midgard]]*
+## Ficha (Histórica - Solo Referencia)
+| Atributo | Valor |
+|----------|-------|
+| **Acto** | Acto I (VERSIÓN TEST - ELIMINADA) |
+| **Mundo** | Midgar (VERSIÓN TEST) |
+| **Nivel** | 12 |
+| **Tipo** | Jefe de Prueba |
+
+## Stats (Referencia)
+- **HP:** 300 | **MP:** 100
+- **ATK:** 18 | **DEF:** 14 | **AGI:** 10
+
+## Habilidades (Referencia)
+- **Golpe Helado** — Daño hielo + reduce furia -20%
+- **Llamada de los Caídos** — Invoca 2 Draugrs (cada 3 turnos)
+- **Aura de Niflheim** — Pasiva: aliados pierden 5 furia/turno
+
+## Por qué se eliminó
+1. **No existe en Notion** — La historia real no tiene Draugr Rey en Midgar
+2. **Boss real es Jörmundgander** — Serpiente del Mundo, 3 fases, elección moral (curar no matar)
+3. **Mecánica genérica** — Solo gestión furia + invocación adds, sin narrativa
+4. **Recompensa genérica** — Corona Hielo (llave Alfheim) vs Partículas Estrella + elección moral
+
+---
+
+## Reemplazo Real: Jörmundgander
+
+| Aspecto | Draugr Rey (Test) | Jörmundgander (Real) |
+|---------|-------------------|---------------------|
+| **Nivel** | 12 | **25** |
+| **Fases** | 1 | **3 + Elección Moral** |
+| **Mecánica** | Gestión furia + adds | Rotación inversa stats + Curar con Bastón Odín |
+| **Elección Moral** | ❌ No | ✅ **SÍ (Curar vs Matar)** |
+| **Recompensa** | Corona Hielo (llave genérica) | **Partículas Estrella + Alfheim + Logro "Defensor Midgar"** |
+| **Lore** | No-muerto genérico | **Serpiente del Mundo, rota Midgar, controlada por Odín** |
+
+---
+
+*Archivo mantenido solo como referencia histórica. **No usar en implementación final.***
+
+*Historia real: `Jormungander.md` | Mundo real: `Midgard.md` | JSON real: `data/maps/midgar.json`*

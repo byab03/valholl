@@ -1,7 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 
-const mapsDir = path.join(__dirname, "../data/maps");
+const mapsDir = path.join(__dirname, "../Mundos/Alfheim/Data");
 
 function loadAlfheimWorld() {
   const text = fs.readFileSync(path.join(mapsDir, "alfheim.json"), "utf8");
